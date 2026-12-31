@@ -3,7 +3,7 @@
 Per-app audio mixer, parametric EQ, dynamics, inputs, hotkeys, and AirPlay routing for **macOS 15+** (Apple Silicon & Intel).
 
 <p align="center">
-  <img src="assets/mixer-main.png" alt="MiXer v1.13 main window" width="760">
+  <img src="assets/mixer-main.jpg" alt="MiXer showing multiple output groups, Bluetooth and multi-output routing, per-app boost, and Night Mode" width="820">
 </p>
 
 ## Download
@@ -11,7 +11,20 @@ Per-app audio mixer, parametric EQ, dynamics, inputs, hotkeys, and AirPlay routi
 Get the latest installer from the **[Releases page](https://github.com/092Moon/Mixer/releases/latest)**:
 
 - **`Mixer-1.13.dmg`** — Universal (`arm64` + `x86_64`). Drag **Mixer.app** into **Applications**.
-- **`Uninstall Mixer.pkg`** — Standalone uninstaller (also embedded inside `Mixer.app` and accessible via **General Settings → Uninstall…**).
+- **`Uninstall.Mixer.pkg`** — Standalone uninstaller (also embedded inside `Mixer.app` and accessible via **General Settings → Uninstall…**).
+
+## Features
+
+- **Per-App Volume & Boost** — Adjust every running app independently with precision drag-only sliders (trackpad/mouse scrolling over sliders never accidentally changes volume). Includes up to 4× software boost with a clear 100% unity marker, per-app mute, and quick reset buttons.
+- **Multi-Output & Group Routing** — Group apps automatically by speaker (Built-in, Bluetooth, USB/HDMI, or AirPlay). Route any single app to **multiple outputs at the same time** (for example, headphones + built-in speakers) with independent per-output trim.
+- **Customizable Layout** — Toggle any group between horizontal rows and vertical channel strips. When multiple output groups are active, click **Arrange** for smooth, fluid drag-and-drop reordering of groups and individual pills.
+- **Equalizer & AutoEQ** — Built-in parametric, graphic (10/31-band), and tone EQ modes with a live FFT spectrum overlay, headroom management, and an **AutoEQ** preset database.
+- **Dynamics & Night Mode** — Real-time compressor presets including **Night Mode** and **Voice Leveler** to tame loud peaks and keep dialogue clear.
+- **Inputs & Monitoring** — View live microphone/input levels and optionally enable headphone monitoring from the **Inputs** page.
+- **Profiles & Global Hotkeys** — Save and switch between custom mix profiles (e.g. Default, Gaming, Focus) per group or from the menu bar, and bind global keyboard shortcuts in **Hotkeys**.
+- **AirPlay 1 & 2** — Discover nearby AirPlay speakers and TVs on your local network, pair with PIN support, and route apps alongside local speakers.
+- **Menu Bar Console** — Quick access to app sliders, master output, and profiles directly from the macOS menu bar.
+- **Sparkle 2 Auto-Updates** — Major releases are delivered automatically with EdDSA signature verification. Check anytime via **Mixer → Check for Updates…** or **General Settings → Software Updates**.
 
 ## First Launch
 
@@ -29,17 +42,9 @@ Because builds are ad-hoc signed:
    - **Microphone** — only requested if you enable live input metering or headphone monitoring on the **Inputs** page.
    - **Local Network** — only requested if you discover and route audio to AirPlay TVs or speakers.
 
-## Highlights
-
-- **Per-app volume & routing** — independent sliders (drag-only so trackpad swiping never accidentally changes volume), multi-output groups, and fluid group reordering when multiple outputs are active.
-- **Equalizer & Dynamics** — parametric/graphic/tone EQ, AutoEQ presets, Night Mode, and Voice Leveler.
-- **Inputs, Profiles & Hotkeys** — live microphone monitoring, saved mixes, and global shortcuts.
-- **AirPlay 1 & 2** — discover and route apps alongside local speakers.
-- **Sparkle 2 updates** — major releases are delivered automatically (EdDSA-signed). Check anytime via **Mixer → Check for Updates…** or **General Settings → Software Updates**.
-
 ## Uninstall
 
-Open **General Settings** inside Mixer and click **Uninstall…**, or run **`Uninstall Mixer.pkg`** directly. It quits Mixer, deletes the app, removes saved preferences, profiles, caches, and pairing storage, and resets Screen & System Audio Recording and Microphone permissions.
+Open **General Settings** inside Mixer and click **Uninstall…**, or run **`Uninstall.Mixer.pkg`** directly. It quits Mixer, deletes the app, removes saved preferences, profiles, caches, and pairing storage, and resets Screen & System Audio Recording and Microphone permissions.
 
 ## Notes
 
