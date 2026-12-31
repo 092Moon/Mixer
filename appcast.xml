@@ -5,5 +5,14 @@
     <link>https://github.com/092Moon/Mixer</link>
     <description>Major releases of Mixer for macOS 15+.</description>
     <language>en</language>
+    <item>
+      <title>Mixer 1.13</title>
+      <pubDate>Thu, 31 Dec 2026 10:09:05 GMT</pubDate>
+      <sparkle:version>5</sparkle:version>
+      <sparkle:shortVersionString>1.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description>Initial public release: Universal binary (Apple Silicon &amp; Intel), Sparkle 2 auto-updates, embedded uninstaller, drag-only volume sliders, fluid multi-group reordering, Inputs, Dynamics, AutoEQ, and grouped Settings.</description>
+      <enclosure url="https://github.com/092Moon/Mixer/releases/download/v1.13/Mixer-1.13.dmg" length="10369436" type="application/octet-stream" sparkle:edSignature="6FtlqlSDvqiVEI0RiEc7GCUjroHD/GGwVEjCvGfazBL+ioNnNKTVokaVGiJk/C1jQRcy+27RkzGBYUdyxiISCw==" />
+    </item>
   </channel>
 </rss>
