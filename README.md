@@ -8,10 +8,7 @@ Per-app audio mixer, parametric EQ, dynamics, inputs, hotkeys, and AirPlay routi
 
 ## Download
 
-Get the latest installer from the **[Releases page](https://github.com/092Moon/Mixer/releases/latest)**:
-
-- **`Mixer-1.13.dmg`** — Universal (`arm64` + `x86_64`). Drag **Mixer.app** into **Applications**.
-- **`Uninstall.Mixer.pkg`** — Standalone uninstaller (also embedded inside `Mixer.app` and accessible via **General Settings → Uninstall…**).
+**[Download Mixer 1.13 for Mac](https://github.com/092Moon/Mixer/releases/download/v1.13/Mixer-1.13-build6.dmg)** · Build 6 · Apple Silicon and Intel
 
 ## Features
 
@@ -30,7 +27,7 @@ Get the latest installer from the **[Releases page](https://github.com/092Moon/M
 
 Because builds are ad-hoc signed:
 
-1. Open **`Mixer-1.13.dmg`** and drag **Mixer.app** into **Applications**.
+1. Open **`Mixer-1.13-build6.dmg`** and drag **Mixer.app** into **Applications**.
 2. Open **Mixer** from Applications.
 3. If macOS says it cannot verify the developer, go to **System Settings → Privacy & Security**, scroll down, and click **Open Anyway**.
    - Or run once in Terminal:
@@ -44,7 +41,7 @@ Because builds are ad-hoc signed:
 
 ## Uninstall
 
-Open **General Settings** inside Mixer and click **Uninstall…**, or run **`Uninstall.Mixer.pkg`** directly. It quits Mixer, deletes the app, removes saved preferences, profiles, caches, and pairing storage, and resets Screen & System Audio Recording and Microphone permissions.
+Open **General Settings** inside Mixer and choose **Uninstall… → Open Uninstaller**. It quits Mixer, deletes the app, removes saved preferences, profiles, caches, and pairing storage, and resets Screen & System Audio Recording and Microphone permissions.
 
 ## Notes
 

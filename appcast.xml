@@ -7,12 +7,12 @@
     <language>en</language>
     <item>
       <title>Mixer 1.13</title>
-      <pubDate>Thu, 31 Dec 2026 10:19:51 GMT</pubDate>
-      <sparkle:version>5</sparkle:version>
+      <pubDate>Thu, 31 Dec 2026 11:22:59 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
       <sparkle:shortVersionString>1.13</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
-      <description>Initial public release: Universal binary (Apple Silicon &amp; Intel), Sparkle 2 auto-updates, embedded uninstaller, drag-only volume sliders, fluid multi-group reordering, consistent dropdown chevrons, Inputs, Dynamics, AutoEQ, and grouped Settings.</description>
-      <enclosure url="https://github.com/092Moon/Mixer/releases/download/v1.13/Mixer-1.13.dmg" length="10369124" type="application/octet-stream" sparkle:edSignature="iivC7LnbXcMSTh2ra05l+CG5K6lPRNASJsGFPdQw8BONO2KXPHH1nLR9CrUnkgIWOsz/dz7nOrqyYfQTHT9LCw==" />
+      <description>Updated Electric Ocean installer with a fixed layout and an uninstaller built into Mixer Settings.</description>
+      <enclosure url="https://github.com/092Moon/Mixer/releases/download/v1.13/Mixer-1.13-build6.dmg" type="application/octet-stream" sparkle:edSignature="IWjkISmmTcX+i0NBkdD5aE19zroyCFCie6JVl0nQ4/RPLW56jPkSOt/O6fA6Jw6va+08OFxiRjIwIuuuOYhbCQ==" length="11268862" />
     </item>
   </channel>
 </rss>
