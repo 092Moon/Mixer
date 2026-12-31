@@ -3,7 +3,7 @@
 Per-app audio mixer, parametric EQ, dynamics, inputs, hotkeys, and AirPlay routing for **macOS 15+** (Apple Silicon & Intel).
 
 <p align="center">
-  <img src="assets/mixer-main.jpg" alt="MiXer showing multiple output groups, Bluetooth and multi-output routing, per-app boost, and Night Mode" width="820">
+  <img src="assets/mixer-main.png" alt="MiXer showing multiple output groups, Bluetooth and multi-output routing, per-app boost, and Night Mode" width="820">
 </p>
 
 ## Download
