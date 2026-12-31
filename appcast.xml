@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+  <channel>
+    <title>Mixer</title>
+    <link>https://github.com/092Moon/Mixer</link>
+    <description>Major releases of Mixer for macOS 15+.</description>
+    <language>en</language>
+  </channel>
+</rss>
