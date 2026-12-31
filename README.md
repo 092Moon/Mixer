@@ -1,4 +1,4 @@
-# MiXer
+# Mixer
 
 Per-app audio mixer, parametric EQ, dynamics, inputs, hotkeys, and AirPlay routing for **macOS 15+** (Apple Silicon & Intel).
 
