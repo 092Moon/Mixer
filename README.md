@@ -1,4 +1,4 @@
-# MiXer
+# Mixer
 
 Per-app audio mixer, EQ, and AirPlay routing for **macOS 15+**.
 
