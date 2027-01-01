@@ -10,6 +10,18 @@ Per-app audio mixer, parametric EQ, dynamics, inputs, hotkeys, and AirPlay routi
 
 **[Download Mixer 1.13 for Mac](https://github.com/092Moon/Mixer/releases/download/v1.13/Mixer-1.13-build6.dmg)** · Build 6 · Apple Silicon and Intel
 
+<details>
+<summary>Verify download</summary>
+
+SHA-256 for `Mixer-1.13-build6.dmg`:
+
+```text
+eb3800c66c45dfbbbc141d77db16054e0ec36f2ccaddb6a880028acbdfac99a7
+```
+
+On macOS, run `shasum -a 256 Mixer-1.13-build6.dmg` and compare the result above.
+</details>
+
 ## Features
 
 - **Per-App Volume & Boost** — Adjust every running app independently with precision drag-only sliders (trackpad/mouse scrolling over sliders never accidentally changes volume). Includes up to 4× software boost with a clear 100% unity marker, per-app mute, and quick reset buttons.
